@@ -1,0 +1,7 @@
+{
+  "name": "Investigador Cuanti",
+  "description": "An expert AI assistant for quantitative research, specialized in thesis structure, APA 7th edition, and sourcing information from academic repositories. Features voice-to-text, text-to-voice, live conversation, and file analysis capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
